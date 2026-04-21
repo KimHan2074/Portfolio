@@ -40,7 +40,7 @@ export default function App() {
       if (i === currentText.length) {
         clearInterval(interval);
       }
-    }, 90); 
+    }, 120); 
 
     return () => clearInterval(interval);
   }, []);
